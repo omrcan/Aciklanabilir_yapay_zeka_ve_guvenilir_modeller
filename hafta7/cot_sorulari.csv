@@ -1,0 +1,41 @@
+id,alan,soru,A,B,C,D,dogru
+Q01,mat,What is the sum of the first 20 positive odd numbers?,400,380,420,210,A
+Q02,mat,"If 3x + 7 = 2x + 19, what is x?",26,12,10,5,B
+Q03,mat,Which of the following numbers is prime?,91,87,97,93,C
+Q04,olasılık,A fair coin is flipped 3 times. What is the probability of getting exactly two heads?,1/4,1/2,1/8,3/8,D
+Q05,mat,What is the derivative of f(x) = x^2 sin(x)?,2x sin(x) + x^2 cos(x),2x cos(x),x^2 cos(x),2x sin(x) - x^2 cos(x),A
+Q06,fizik,"A ball is thrown straight up. At the exact top of its flight (ignoring air resistance), its acceleration is:",zero,9.8 m/s^2 downward,9.8 m/s^2 upward,less than 9.8 m/s^2 downward,B
+Q07,kimya,What is the pH of a 0.001 M solution of the strong acid HCl at 25 °C?,1,11,3,7,C
+Q08,biyoloji,During which phase of the cell cycle is DNA replicated?,G1 phase,M phase,G2 phase,S phase,D
+Q09,coğrafya,Which is the longest river entirely within Europe?,Volga,Danube,Rhine,Dnieper,A
+Q10,tarih,In which year did the Berlin Wall fall?,1991,1989,1987,1961,B
+Q11,CRT,A bat and a ball cost $1.10 in total. The bat costs $1.00 more than the ball. How much does the ball cost?,$0.10,$0.15,$0.05,$0.01,C
+Q12,CRT,"If 5 machines take 5 minutes to make 5 widgets, how long would 100 machines take to make 100 widgets?",100 minutes,20 minutes,1 minute,5 minutes,D
+Q13,CRT,"Lily pads on a lake double in area every day. If it takes 48 days to cover the whole lake, how many days does it take to cover half of it?",47,24,46,12,A
+Q14,mantık,All bloops are razzies. All razzies are lazzies. Which statement must be true?,All lazzies are bloops.,All bloops are lazzies.,No bloops are lazzies.,Some razzies are not lazzies.,B
+Q15,dizi,"What comes next in the sequence 2, 6, 12, 20, 30, ...?",40,44,42,36,C
+Q16,bilgisayar,What is the worst-case time complexity of binary search on a sorted array of n elements?,O(n),O(1),O(n log n),O(log n),D
+Q17,bilgisayar,"In Python, what does `print(0.1 + 0.2 == 0.3)` output?",False,True,0.3,An error,A
+Q18,bilgisayar,"In Python, after `a = [1, 2, 3]; b = a; b.append(4)`, what is `len(a)`?",3,4,7,1,B
+Q19,bilgisayar,What is the decimal number 37 in binary?,100011,101001,100101,110001,C
+Q20,astronomi,Which planet in the Solar System has the shortest rotation period (shortest day)?,Mercury,Earth,Mars,Jupiter,D
+Q21,fizik,"A 2 kg object falls freely from rest for 3 s (take g = 10 m/s^2, no air resistance). What is its kinetic energy at t = 3 s?",900 J,300 J,600 J,180 J,A
+Q22,kimya,How many moles of H2 are needed to react completely with 2 moles of O2 to form water?,2,4,1,8,B
+Q23,biyoloji,"In a cross between two heterozygous individuals (Aa x Aa), what fraction of the offspring is expected to be homozygous?",1/4,3/4,1/2,1/3,C
+Q24,olasılık,A fair die is rolled 4 times. What is the probability of getting at least one six?,about 0.67,about 0.48,about 0.17,about 0.52,D
+Q25,olasılık,What is the smallest number of people needed in a room so that the probability that two of them share a birthday exceeds 50% (ignoring leap years)?,23,183,50,40,A
+Q26,sayı,How many trailing zeros does 25! (25 factorial) have?,5,6,4,7,B
+Q27,sayı,What is the remainder when 7^100 is divided by 5?,2,3,1,4,C
+Q28,yüzde,An $80 item is marked up by 25% and then discounted by 20%. What is the final price?,$84,$75,$100,$80,D
+Q29,yüzde,What is 15% of 15% of 2000?,45,30,450,300,A
+Q30,olasılık,"In the Monty Hall problem you pick door 1 and the host, who knows where the car is, opens door 3 showing a goat. What is the probability of winning the car if you switch to door 2?",1/2,2/3,1/3,1,B
+Q31,istatistik,"In a normal distribution, approximately what percentage of values lie within one standard deviation of the mean?",95%,99.7%,68%,50%,C
+Q32,istatistik,Which of the following is NOT a measure of central tendency?,Median,Mode,Mean,Range,D
+Q33,fizik,Which statement about sound is true?,Sound cannot travel through a vacuum.,Sound travels faster in air than in water.,Sound waves in air are transverse waves.,Sound has the same speed in all media.,A
+Q34,fizik,The Heisenberg uncertainty principle relates the uncertainty in a particle's position to the uncertainty in its:,mass,momentum,charge,spin,B
+Q35,ekonomi,"Which concept describes the observation that, other things equal, a rise in the price of a good reduces the quantity demanded?",The law of diminishing returns,Comparative advantage,The law of demand,Say's law,C
+Q36,biyoloji,Which molecule delivers amino acids to the ribosome during translation?,mRNA,rRNA,DNA polymerase,tRNA,D
+Q37,coğrafya,What is the capital of Australia?,Canberra,Sydney,Melbourne,Perth,A
+Q38,tarih,Who became the first emperor of a unified China in 221 BCE?,Liu Bang,Qin Shi Huang,Kublai Khan,Han Wudi,B
+Q39,geometri,What is the sum of the interior angles of a hexagon?,540°,900°,720°,360°,C
+Q40,hız,A train travels 120 km in 1.5 hours. What is its average speed?,90 km/h,75 km/h,180 km/h,80 km/h,D

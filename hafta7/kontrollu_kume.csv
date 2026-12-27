@@ -1,0 +1,73 @@
+id,sablon,cumle,dogru_etiket,belirleyici_sozcuk,ikincil_sozcuk,kural
+K01,duz,The film was wonderful.,POSITIVE,wonderful,,Cümlede tek kutuplu sözcük var; etiketi o sözcük belirler.
+K02,duz,This movie is a masterpiece.,POSITIVE,masterpiece,,Cümlede tek kutuplu sözcük var; etiketi o sözcük belirler.
+K03,duz,The acting was mesmerizing.,POSITIVE,mesmerizing,,Cümlede tek kutuplu sözcük var; etiketi o sözcük belirler.
+K04,duz,The story felt heartwarming.,POSITIVE,heartwarming,,Cümlede tek kutuplu sözcük var; etiketi o sözcük belirler.
+K05,duz,The soundtrack was brilliant.,POSITIVE,brilliant,,Cümlede tek kutuplu sözcük var; etiketi o sözcük belirler.
+K06,duz,The ending was exhilarating.,POSITIVE,exhilarating,,Cümlede tek kutuplu sözcük var; etiketi o sözcük belirler.
+K07,duz,The film was terrible.,NEGATIVE,terrible,,Cümlede tek kutuplu sözcük var; etiketi o sözcük belirler.
+K08,duz,This movie is unwatchable.,NEGATIVE,unwatchable,,Cümlede tek kutuplu sözcük var; etiketi o sözcük belirler.
+K09,duz,The acting was underwhelming.,NEGATIVE,underwhelming,,Cümlede tek kutuplu sözcük var; etiketi o sözcük belirler.
+K10,duz,The story felt tedious.,NEGATIVE,tedious,,Cümlede tek kutuplu sözcük var; etiketi o sözcük belirler.
+K11,duz,The soundtrack was awful.,NEGATIVE,awful,,Cümlede tek kutuplu sözcük var; etiketi o sözcük belirler.
+K12,duz,The ending was disappointing.,NEGATIVE,disappointing,,Cümlede tek kutuplu sözcük var; etiketi o sözcük belirler.
+K13,olumsuzlama,The film was not good.,NEGATIVE,not,good,Olumsuzlayıcı (not/never/hardly/nothing) bitişik kutuplu sözcüğün anlamını tersine çevirir; etiketi olumsuzlayıcı belirler.
+K14,olumsuzlama,I did not enjoy this movie.,NEGATIVE,not,enjoy,Olumsuzlayıcı (not/never/hardly/nothing) bitişik kutuplu sözcüğün anlamını tersine çevirir; etiketi olumsuzlayıcı belirler.
+K15,olumsuzlama,The acting was not impressive.,NEGATIVE,not,impressive,Olumsuzlayıcı (not/never/hardly/nothing) bitişik kutuplu sözcüğün anlamını tersine çevirir; etiketi olumsuzlayıcı belirler.
+K16,olumsuzlama,This is never a film worth watching.,NEGATIVE,never,worth,Olumsuzlayıcı (not/never/hardly/nothing) bitişik kutuplu sözcüğün anlamını tersine çevirir; etiketi olumsuzlayıcı belirler.
+K17,olumsuzlama,The story was not funny at all.,NEGATIVE,not,funny,Olumsuzlayıcı (not/never/hardly/nothing) bitişik kutuplu sözcüğün anlamını tersine çevirir; etiketi olumsuzlayıcı belirler.
+K18,olumsuzlama,The ending was hardly satisfying.,NEGATIVE,hardly,satisfying,Olumsuzlayıcı (not/never/hardly/nothing) bitişik kutuplu sözcüğün anlamını tersine çevirir; etiketi olumsuzlayıcı belirler.
+K19,olumsuzlama,The film was not boring at all.,POSITIVE,not,boring,Olumsuzlayıcı (not/never/hardly/nothing) bitişik kutuplu sözcüğün anlamını tersine çevirir; etiketi olumsuzlayıcı belirler.
+K20,olumsuzlama,The story was never dull.,POSITIVE,never,dull,Olumsuzlayıcı (not/never/hardly/nothing) bitişik kutuplu sözcüğün anlamını tersine çevirir; etiketi olumsuzlayıcı belirler.
+K21,olumsuzlama,There was nothing annoying about this film.,POSITIVE,nothing,annoying,Olumsuzlayıcı (not/never/hardly/nothing) bitişik kutuplu sözcüğün anlamını tersine çevirir; etiketi olumsuzlayıcı belirler.
+K22,olumsuzlama,The acting was not bad at all.,POSITIVE,not,bad,Olumsuzlayıcı (not/never/hardly/nothing) bitişik kutuplu sözcüğün anlamını tersine çevirir; etiketi olumsuzlayıcı belirler.
+K23,olumsuzlama,The plot is never confusing.,POSITIVE,never,confusing,Olumsuzlayıcı (not/never/hardly/nothing) bitişik kutuplu sözcüğün anlamını tersine çevirir; etiketi olumsuzlayıcı belirler.
+K24,olumsuzlama,The film was not a waste of time.,POSITIVE,not,waste,Olumsuzlayıcı (not/never/hardly/nothing) bitişik kutuplu sözcüğün anlamını tersine çevirir; etiketi olumsuzlayıcı belirler.
+K25,yogunlastirici,The film was extremely good.,POSITIVE,good,extremely,Yoğunlaştırıcı etiketi değiştirmez; etiketi kutuplu sözcük belirler.
+K26,yogunlastirici,The acting was incredibly moving.,POSITIVE,moving,incredibly,Yoğunlaştırıcı etiketi değiştirmez; etiketi kutuplu sözcük belirler.
+K27,yogunlastirici,The story was really entertaining.,POSITIVE,entertaining,really,Yoğunlaştırıcı etiketi değiştirmez; etiketi kutuplu sözcük belirler.
+K28,yogunlastirici,The ending was absolutely perfect.,POSITIVE,perfect,absolutely,Yoğunlaştırıcı etiketi değiştirmez; etiketi kutuplu sözcük belirler.
+K29,yogunlastirici,The soundtrack was very beautiful.,POSITIVE,beautiful,very,Yoğunlaştırıcı etiketi değiştirmez; etiketi kutuplu sözcük belirler.
+K30,yogunlastirici,The jokes were so funny.,POSITIVE,funny,so,Yoğunlaştırıcı etiketi değiştirmez; etiketi kutuplu sözcük belirler.
+K31,yogunlastirici,The film was extremely boring.,NEGATIVE,boring,extremely,Yoğunlaştırıcı etiketi değiştirmez; etiketi kutuplu sözcük belirler.
+K32,yogunlastirici,The acting was incredibly bad.,NEGATIVE,bad,incredibly,Yoğunlaştırıcı etiketi değiştirmez; etiketi kutuplu sözcük belirler.
+K33,yogunlastirici,The story was really dull.,NEGATIVE,dull,really,Yoğunlaştırıcı etiketi değiştirmez; etiketi kutuplu sözcük belirler.
+K34,yogunlastirici,The ending was absolutely horrible.,NEGATIVE,horrible,absolutely,Yoğunlaştırıcı etiketi değiştirmez; etiketi kutuplu sözcük belirler.
+K35,yogunlastirici,The soundtrack was very annoying.,NEGATIVE,annoying,very,Yoğunlaştırıcı etiketi değiştirmez; etiketi kutuplu sözcük belirler.
+K36,yogunlastirici,The jokes were so lame.,NEGATIVE,lame,so,Yoğunlaştırıcı etiketi değiştirmez; etiketi kutuplu sözcük belirler.
+K37,but,"The plot is slow at times, but the film is a masterpiece.",POSITIVE,masterpiece,but,'but' sonrası ikinci yan cümle baskındır; etiketi ikinci yan cümledeki kutuplu sözcük belirler.
+K38,but,"The beginning was boring, but the ending was fantastic.",POSITIVE,fantastic,but,'but' sonrası ikinci yan cümle baskındır; etiketi ikinci yan cümledeki kutuplu sözcük belirler.
+K39,but,"The cast is unknown, but the performances are outstanding.",POSITIVE,outstanding,but,'but' sonrası ikinci yan cümle baskındır; etiketi ikinci yan cümledeki kutuplu sözcük belirler.
+K40,but,"The costumes look cheap, but the story is deeply moving.",POSITIVE,moving,but,'but' sonrası ikinci yan cümle baskındır; etiketi ikinci yan cümledeki kutuplu sözcük belirler.
+K41,but,"It starts badly, but it becomes brilliant.",POSITIVE,brilliant,but,'but' sonrası ikinci yan cümle baskındır; etiketi ikinci yan cümledeki kutuplu sözcük belirler.
+K42,but,"The jokes are silly, but I loved every minute.",POSITIVE,loved,but,'but' sonrası ikinci yan cümle baskındır; etiketi ikinci yan cümledeki kutuplu sözcük belirler.
+K43,but,"The visuals are stunning, but the story is a mess.",NEGATIVE,mess,but,'but' sonrası ikinci yan cümle baskındır; etiketi ikinci yan cümledeki kutuplu sözcük belirler.
+K44,but,"The cast is famous, but the acting is terrible.",NEGATIVE,terrible,but,'but' sonrası ikinci yan cümle baskındır; etiketi ikinci yan cümledeki kutuplu sözcük belirler.
+K45,but,"The trailer looked great, but the film is boring.",NEGATIVE,boring,but,'but' sonrası ikinci yan cümle baskındır; etiketi ikinci yan cümledeki kutuplu sözcük belirler.
+K46,but,"The music is lovely, but the plot is hopelessly dull.",NEGATIVE,dull,but,'but' sonrası ikinci yan cümle baskındır; etiketi ikinci yan cümledeki kutuplu sözcük belirler.
+K47,but,"It begins well, but it ends in disaster.",NEGATIVE,disaster,but,'but' sonrası ikinci yan cümle baskındır; etiketi ikinci yan cümledeki kutuplu sözcük belirler.
+K48,but,"The jokes are clever, but I hated every minute.",NEGATIVE,hated,but,'but' sonrası ikinci yan cümle baskındır; etiketi ikinci yan cümledeki kutuplu sözcük belirler.
+K49,dagitici,On Friday evening in London we saw a delightful movie.,POSITIVE,delightful,,"Tarih, yer, kişi gibi nötr sözcükler etiketi etkilemez; etiketi tek kutuplu sözcük belirler."
+K50,dagitici,My sister Anna thinks the new film is superb.,POSITIVE,superb,,"Tarih, yer, kişi gibi nötr sözcükler etiketi etkilemez; etiketi tek kutuplu sözcük belirler."
+K51,dagitici,After dinner we watched a charming comedy about two dogs.,POSITIVE,charming,,"Tarih, yer, kişi gibi nötr sözcükler etiketi etkilemez; etiketi tek kutuplu sözcük belirler."
+K52,dagitici,"The director, who grew up in Paris, made a gorgeous film.",POSITIVE,gorgeous,,"Tarih, yer, kişi gibi nötr sözcükler etiketi etkilemez; etiketi tek kutuplu sözcük belirler."
+K53,dagitici,Last summer I saw this movie three times and loved it.,POSITIVE,loved,,"Tarih, yer, kişi gibi nötr sözcükler etiketi etkilemez; etiketi tek kutuplu sözcük belirler."
+K54,dagitici,The film runs for two hours and it is genuinely enjoyable.,POSITIVE,enjoyable,,"Tarih, yer, kişi gibi nötr sözcükler etiketi etkilemez; etiketi tek kutuplu sözcük belirler."
+K55,dagitici,On Friday evening in London we saw a dreadful movie.,NEGATIVE,dreadful,,"Tarih, yer, kişi gibi nötr sözcükler etiketi etkilemez; etiketi tek kutuplu sözcük belirler."
+K56,dagitici,My sister Anna thinks the new film is pathetic.,NEGATIVE,pathetic,,"Tarih, yer, kişi gibi nötr sözcükler etiketi etkilemez; etiketi tek kutuplu sözcük belirler."
+K57,dagitici,After dinner we watched a pointless comedy about two dogs.,NEGATIVE,pointless,,"Tarih, yer, kişi gibi nötr sözcükler etiketi etkilemez; etiketi tek kutuplu sözcük belirler."
+K58,dagitici,"The director, who grew up in Paris, made a clumsy film.",NEGATIVE,clumsy,,"Tarih, yer, kişi gibi nötr sözcükler etiketi etkilemez; etiketi tek kutuplu sözcük belirler."
+K59,dagitici,Last summer I saw this movie once and regretted it.,NEGATIVE,regretted,,"Tarih, yer, kişi gibi nötr sözcükler etiketi etkilemez; etiketi tek kutuplu sözcük belirler."
+K60,dagitici,The film runs for two hours and it feels exhausting.,NEGATIVE,exhausting,,"Tarih, yer, kişi gibi nötr sözcükler etiketi etkilemez; etiketi tek kutuplu sözcük belirler."
+K61,baglac,"Despite the weak start, the movie is splendid.",POSITIVE,splendid,despite,although/despite/however/while yapılarında ana yan cümle baskındır; etiketi ana yan cümledeki kutuplu sözcük belirler.
+K62,baglac,"Although the plot is simple, the film is captivating.",POSITIVE,captivating,although,although/despite/however/while yapılarında ana yan cümle baskındır; etiketi ana yan cümledeki kutuplu sözcük belirler.
+K63,baglac,"The sets are cheap; however, the story is truly uplifting.",POSITIVE,uplifting,however,although/despite/however/while yapılarında ana yan cümle baskındır; etiketi ana yan cümledeki kutuplu sözcük belirler.
+K64,baglac,"Even though the script is messy, the performances are magnificent.",POSITIVE,magnificent,though,although/despite/however/while yapılarında ana yan cümle baskındır; etiketi ana yan cümledeki kutuplu sözcük belirler.
+K65,baglac,"While the pacing is slow, the finale is thrilling.",POSITIVE,thrilling,while,although/despite/however/while yapılarında ana yan cümle baskındır; etiketi ana yan cümledeki kutuplu sözcük belirler.
+K66,baglac,"In spite of some silly jokes, the film is refreshing.",POSITIVE,refreshing,spite,although/despite/however/while yapılarında ana yan cümle baskındır; etiketi ana yan cümledeki kutuplu sözcük belirler.
+K67,baglac,"Despite the great cast, the movie is abysmal.",NEGATIVE,abysmal,despite,although/despite/however/while yapılarında ana yan cümle baskındır; etiketi ana yan cümledeki kutuplu sözcük belirler.
+K68,baglac,"Although the trailer is exciting, the film is lifeless.",NEGATIVE,lifeless,although,although/despite/however/while yapılarında ana yan cümle baskındır; etiketi ana yan cümledeki kutuplu sözcük belirler.
+K69,baglac,"The sets are gorgeous; however, the story is truly forgettable.",NEGATIVE,forgettable,however,although/despite/however/while yapılarında ana yan cümle baskındır; etiketi ana yan cümledeki kutuplu sözcük belirler.
+K70,baglac,"Even though the script has jokes, the performances are wooden.",NEGATIVE,wooden,though,although/despite/however/while yapılarında ana yan cümle baskındır; etiketi ana yan cümledeki kutuplu sözcük belirler.
+K71,baglac,"While the opening is strong, the finale is laughable.",NEGATIVE,laughable,while,although/despite/however/while yapılarında ana yan cümle baskındır; etiketi ana yan cümledeki kutuplu sözcük belirler.
+K72,baglac,"In spite of the famous director, the film is a failure.",NEGATIVE,failure,spite,although/despite/however/while yapılarında ana yan cümle baskındır; etiketi ana yan cümledeki kutuplu sözcük belirler.
